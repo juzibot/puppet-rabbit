@@ -363,6 +363,16 @@ class PuppetRabbit extends PUPPET.Puppet {
     return data.consultCard as any
   }
 
+  override async messageQuestionList(messageId: string): Promise<PUPPET.payloads.QuestionList> {
+    const data = await this.mqManager.sendMqCommand({
+      commandType: MqCommandType.messageQuestionList,
+      data: {
+        messageId,
+      },
+    })
+    return data.questionList
+  }
+
   override async messageSendPremiumOnlineAppointmentCard(conversationId: string, premiumOnlineAppointmentCardSendPayload: PremiumOnlineAppointmentCardSendPayload) {
     const response = await this.mqManager.sendMqCommand({
       commandType: MqCommandType.messageSendPremiumOnlineAppointmentCard,

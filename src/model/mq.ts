@@ -76,6 +76,7 @@ export enum MqCommandType {
 
   listConsultCards = 'listConsultCards',
   messageConsultCard = 'messageConsultCard',
+  messageQuestionList = 'messageQuestionList',
   messageSendPremiumOnlineAppointmentCard = 'messageSendPremiumOnlineAppointmentCard',
   listPremiumOnlineAppointmentCards = 'listPremiumOnlineAppointmentCards',
   messagePremiumOnlineAppointmentCard = 'messagePremiumOnlineAppointmentCard',
@@ -195,6 +196,7 @@ export type PuppetRequestTypeMap = {
 
   [MqCommandType.listConsultCards]: PuppetDTO.ListConsultCardsRequest
   [MqCommandType.messageConsultCard]: PuppetDTO.MessageConsultCardRequest
+  [MqCommandType.messageQuestionList]: PuppetDTO.MessageQuestionListRequest
   [MqCommandType.messageSendPremiumOnlineAppointmentCard]: PuppetDTO.MessageSendPremiumOnlineAppointmentCardRequest
   [MqCommandType.listPremiumOnlineAppointmentCards]: PuppetDTO.ListPremiumOnlineAppointmentCardsRequest
   [MqCommandType.messagePremiumOnlineAppointmentCard]: PuppetDTO.MessagePremiumOnlineAppointmentCardRequest
@@ -298,6 +300,7 @@ export type PuppetResponseTypeMap = {
 
   [MqCommandType.listConsultCards]: PuppetDTO.ListConsultCardsResponse
   [MqCommandType.messageConsultCard]: PuppetDTO.MessageConsultCardResponse
+  [MqCommandType.messageQuestionList]: PuppetDTO.MessageQuestionListResponse
   [MqCommandType.messageSendPremiumOnlineAppointmentCard]: PuppetDTO.MessageSendPremiumOnlineAppointmentCardResponse
   [MqCommandType.listPremiumOnlineAppointmentCards]: PuppetDTO.ListPremiumOnlineAppointmentCardsResponse
   [MqCommandType.messagePremiumOnlineAppointmentCard]: PuppetDTO.MessagePremiumOnlineAppointmentCardResponse

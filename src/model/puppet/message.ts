@@ -265,6 +265,14 @@ export type MessageConsultCardResponse = {
   consultCard: payloads.ConsultCard
 }
 
+export type MessageQuestionListRequest = {
+  messageId: string,
+}
+
+export type MessageQuestionListResponse = {
+  questionList: payloads.QuestionList
+}
+
 export type MessageSendPremiumOnlineAppointmentCardRequest = {
   conversationId: string,
   cardType: string,
