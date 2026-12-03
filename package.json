@@ -1,6 +1,6 @@
 {
   "name": "@juzi/wechaty-puppet-rabbit",
-  "version": "1.0.55",
+  "version": "1.0.56",
   "type": "module",
   "description": "",
   "main": "index.js",
